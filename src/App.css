@@ -1,38 +1,143 @@
-.App {
-  text-align: center;
+.game-background {
+    background-color: black;
+    border-radius: 5px;
+    padding : 10px 20px;
+    overflow: hidden;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.game-container {
+    max-width : 800px;
+    height : 600px;
+    margin-left: 20%;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.brown-box {
+    display : flex;
+    margin-top : 70px;
+    background-color: #644d1f;
+    width : 100%;
+    height : 15%;
+    border-top-left-radius :10px;
+    border-top-right-radius :10px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.score-board {
+    padding : 20px;
+    display : flex;
 }
 
-.App-link {
-  color: #61dafb;
+.score {
+    color : white;
+    font-size : 20px;
+    margin : 10px ;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.fruit-image {
+    height: 40px;
+    width: 40px;
 }
+
+.grid-container {
+    display: grid;  
+    grid-template-columns: repeat(20, 1fr);
+    gap : 0px;
+    border :20px #b7410e;
+}
+
+.grid-container.playing {
+    grid-template-rows: repeat(12, 1fr);
+}
+
+.grid-container.game-over {
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.grid-row {
+    display: contents;
+}
+.square {
+    text-align: center;
+    padding : 20px;
+    position : relative
+}
+
+.box {
+    position : relative;
+}
+
+.image {
+    position: absolute;
+    height: 40px;
+    width: 40px;
+    top: -16px;
+    left: -20px;
+    transform: translateX(-5%);
+}
+
+
+.light-yellow {
+    background-color: #e8be6b;
+}
+
+.light-green {
+    background-color : #53af5a;
+}
+
+.snake {
+    background-color: brown;
+    
+}
+
+.blurred {
+    background-color: black;
+    opacity : 0.8;
+    pointer-events: none;
+}
+
+.game-over-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.overlay-content {
+    background: #644d1f;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom : 10px;
+    display : flex;
+}
+
+.end-board {
+    padding : 20px;
+}
+.restart-button {
+    color: white;
+    font-size: 20px;
+    background-color: #56ad1e;
+    border: none;
+}
+
+.restart-game {
+    display: flex;
+    background-color: #56ad1e;
+    border-radius: 10px;
+    cursor: pointer;
+    padding: 5px 50px;
+    margin-top : 10px;
+}
+
+.restart-image {
+    width : 40px;
+    height : 40px;
+    margin-top: 8px;
+}
+
